@@ -1,0 +1,66 @@
+
+.card-container {
+  background: #ffffff;
+  padding: 24px 28px;
+  border-radius: 16px;
+  max-width: 360px;
+  width: 90%;
+  text-align: center;
+  margin: 0 auto;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+  border: 1px solid #bbf7d0; /* light green border */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Win image */
+.win-img {
+  width: 160px;
+  max-width: 70%;
+  height: auto;
+  display: block;
+  margin: 0 auto 16px auto;
+  border-radius: 12px;
+}
+
+/* Score text */
+.score {
+  font-size: 18px;
+  font-weight: 600;
+  color: #15803d; /* dark green */
+  margin-bottom: 16px;
+}
+
+/* Button */
+.button {
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #22c55e, #16a34a); /* green gradient */
+  color: #f9fafb;
+  font-size: 14px;
+  font-weight: 600;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.2s ease;
+}
+
+.button:hover {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  box-shadow: 0 10px 24px rgba(34, 197, 94, 0.45);
+  transform: translateY(-1px);
+}
+
+.button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Small responsive tweak */
+@media (max-width: 480px) {
+  .card-container {
+    padding: 20px 18px;
+  }
+
+  .score {
+    font-size: 16px;
+  }
+}

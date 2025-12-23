@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Guess-Number/static/css/main.192e1054.css",
+    "main.js": "/Guess-Number/static/js/main.b5862cc3.js",
+    "static/js/453.32eb7e24.chunk.js": "/Guess-Number/static/js/453.32eb7e24.chunk.js",
+    "index.html": "/Guess-Number/index.html",
+    "main.192e1054.css.map": "/Guess-Number/static/css/main.192e1054.css.map",
+    "main.b5862cc3.js.map": "/Guess-Number/static/js/main.b5862cc3.js.map",
+    "453.32eb7e24.chunk.js.map": "/Guess-Number/static/js/453.32eb7e24.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.192e1054.css",
+    "static/js/main.b5862cc3.js"
+  ]
+}
